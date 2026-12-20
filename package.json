@@ -1,7 +1,7 @@
 {
   "name": "memoria",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "bun --bun vite",
@@ -14,9 +14,13 @@
     "test": "bun test --pass-with-no-tests",
     "quality": "wefaber-quality src --max-issues 0",
     "slop": "wefaber-slop src --max-slop 15",
-    "check": "bun run typecheck && bun run lint && bun run format:check && bun run test && bun run quality && bun run slop"
+    "check": "bun run typecheck && bun run lint && bun run format:check && bun run test && bun run quality && bun run slop",
+    "graph": "bun scripts/build-graph.ts"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
     "@wefaber/tokens": "^0.2.5",
     "@wefaber/ui": "^0.6.1",
     "animejs": "^5.1.0",
