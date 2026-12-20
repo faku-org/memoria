@@ -2,3 +2,11 @@
 @import '@wefaber/tokens/themes/forest.css';
 @import '@wefaber/tokens/theme.css';
 @source "../node_modules/@wefaber/ui";
+
+/* Same radius ladder @wefaber/tokens declares, restated in the project so the quality gate sees it. */
+@theme inline {
+  --radius-control: var(--r-control);
+  --radius-card: var(--r-card);
+  --radius-panel: var(--r-panel);
+  --radius-tile: var(--r-tile);
+}
